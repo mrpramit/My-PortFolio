@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO</title>
+    <link rel="shortcut icon" href="images/favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+</head>
+
+<body>
+    <!-- header stars -->
+    <header class="header">
+        <div class="header-container">
+            <!-- logo -->
+            <div class="logo">
+                <img src="images/logo.svg" alt="">
+            </div>
+
+            <!-- navbar -->
+            <nav class="nav">
+                <a href="#home">HOME</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#work">Projects</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contactForm">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+    <!-- header ends -->
+
+    <!-- hero section starts -->
+    <div class="bg" id="home">
+        <section class="hero">
+            <div>
+                <h1>Frontend <span>Developer</span> & <br /> UI Designer</h1>
+
+                <p>
+                    I’m learning frontend <span>development</span> and <br> building clean, responsive websites using
+                    <br> HTML,
+                    CSS, and
+                    JavaScript.
+                </p>
+                <button class="resume-btn" id="openResume">View Resume</button>
+                
+                <!-- Resume Popup -->
+                <div class="resume-modal" id="resumeModal">
+                    <div class="resume-content">
+                        <span class="close-btn" id="closeResume">&times;</span>
+                
+                        <h2>Pramit Sachan</h2>
+                        <p><strong>Role:</strong> Aspiring Frontend Developer & UI Designer</p>
+                        <p><strong>Skills:</strong> HTML, CSS, JavaScript, Figma</p>
+                        <p><strong>Email:</strong> pramitsachan@gmail.com</p>
+                        <p><strong>Focus:</strong> Clean UI, Responsive Design</p>
+                    </div>
+                </div>
+
+                <span class="img-move">
+                    <img src="images/pexels-negativespace-160107.jpg" alt="">
+                </span>
+                <span class="img-move2">
+                    <img src="images/pexels-pixabay-270488.jpg" alt="">
+                </span>
+            </div>
+
+
+            <div class="hero-avatar">
+                <img src="images/my-pic.jpeg" alt="Avatar">
+            </div>
+        </section>
+        <div class="hero-foot">
+            <div class="hero-foot-container">
+                <img src="https://mattfarley.ca/img/hero-devices.svg" alt="">
+            </div>
+        </div>
+    </div>
+
+    <!-- hero section ends -->
+
+    <!-- about section starts -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2>Hi, I’m Pramit. Nice to meet you.</h2>
+
+            <p>
+                I’m learning frontend development and UI design, with a strong focus on
+                creating clean, simple, and user-friendly interfaces. I design layouts in
+                Figma and convert them into responsive web pages using HTML, CSS, and
+                JavaScript. I’m curious by nature and consistently improving my skills
+                through hands-on projects.
+            </p>
+        </div>
+    </section>
+    <!-- about section ends -->
+
+    <section class="skills" id="skills">
+        <h2>MY SKILLS</h2>
+        <div class="skills-wrapper">
+
+            <div class="skill-card">
+                <div class="icon">
+                    <i class="fa-solid fa-pen-nib"></i>
+                </div>
+                <h3>UI Design</h3>
+                <p>
+                    I design clean and user-friendly interfaces using modern layout
+                    principles and visual hierarchy.
+                </p>
+                <span>Tools</span>
+                <p>Figma</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <h3>Frontend Development</h3>
+                <p>
+                    I build responsive web interfaces and bring designs to life in the
+                    browser.
+                </p>
+                <span>Tech Stack</span>
+                <p>HTML, CSS, JavaScript</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">
+                    <i class="fa-solid fa-rocket"></i>
+                </div>
+                <h3>Learning Mindset</h3>
+                <p>
+                    I continuously improve my skills by building projects and learning best
+                    practices.
+                </p>
+                <span>Focus</span>
+                <p>Clean UI, Responsiveness</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="work" id="work">
+        <h2>My Recent Projects</h2>
+
+        <p class="work-sub">
+            Here are a few projects I’ve worked on. Want to see more?
+            <a href="mailto:pramitsachan1234@gmail.com">Email me.</a>
+        </p>
+
+        <div class="work-cards">
+            <div class="work-card card-1">
+                <img src="images/iip-img.png" alt="">
+                <span>IIP WebPage</span>
+                <a href="#"><button class="live-preview">Live Preview</button></a>
+            </div>
+
+            <div class="work-card card-2">
+                <img src="images/figma-1.png" alt="">
+                <span>Figma Design</span>
+                <a href="https://figma-project-three-theta.vercel.app/"><button class="live-preview">Live
+                        Preview</button></a>
+            </div>
+
+            <div class="work-card card-3">
+                <img src="images/snapshot-1.png" alt="">
+                <span>Myntra Clone</span>
+                <a href="https://myntra-clone-steel-gamma.vercel.app/"><button class="live-preview">Live
+                        Preview</button></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="slider" id="slider">
+        <div class="slider-track" id="sliderTrack">
+
+            <div class="slide">
+                <img src="images/snapshot-1.png" alt="Slide 1">
+            </div>
+
+            <div class="slide">
+                <img src="images/figma-1.png" alt="Slide 2">
+            </div>
+
+            <div class="slide">
+                <img src="images/iip-img.png" alt="Slide 3">
+            </div>
+
+            <div class="slide">
+                <img src="images/pexels-pixabay-270488.jpg" alt="Slide 4">
+            </div>
+            <div class="slide">
+                <img src="images/pexels-negativespace-160107.jpg" alt="Slide 5">
+            </div>
+            <div class="slide">
+                <img src="images/pexels-bibekghosh-14553704.jpg" alt="Slide 6">
+            </div>
+
+        </div>
+    </section>
+
+    <section class="faq" id="faq">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item active">
+            <button class="faq-question">
+                What technologies are you currently working with?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    I am currently working with HTML, CSS, JavaScript, and Figma to build
+                    responsive and user-friendly frontend interfaces.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Are you available for frontend projects or internships?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    Yes, I’m open to frontend internships, learning-based projects, and
+                    collaboration opportunities where I can grow and contribute.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Do you design in Figma before coding?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    Yes, I usually create UI layouts in Figma first and then convert them
+                    into clean and responsive frontend code.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                How can someone contact you?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    You can contact me using the contact form on this website. Messages are
+                    directly sent to my Google Sheet for quick response.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <form class="contact-form" id="contactForm">
+        <h3 class="form-title">Contact Me</h3>
+
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <input type="tel" id="contact" placeholder="Contact Number">
+
+        <select id="purpose">
+            <option value="">Why do you want to connect?</option>
+            <option>Project Discussion</option>
+            <option>Frontend Help</option>
+            <option>UI Design</option>
+            <option>Mentorship</option>
+        </select>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+
+    <footer class="footer">
+        <div class="footer-content">
+
+            <h3>Pramit Sachan</h3>
+            <p>
+                Aspiring Frontend Developer & UI Designer.<br>
+                Building clean, responsive web experiences.
+            </p>
+
+            <div class="footer-links">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Projects</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <span class="footer-copy">
+                © <span id="year"></span> Pramit Sachan ·
+                <span id="dateTime" class="footer-time"></span>
+            </span>
+
+        </div>
+    </footer>
+
+
+
+
+
+
+
+    <script src="js/portfolio.js"></script>
+</body>
+
+</html>
